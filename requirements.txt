@@ -1,0 +1,36 @@
+click>=8.1.8
+# Keep crewai at version 0.130.0
+# Other package versions are flexible and can be changed
+# Only change crewai version if there are critical dependency conflicts that cannot be resolved by other means
+crewai==0.130.0 
+crewai-tools==0.47.1
+
+# Reduce pip backtracking: crewai-tools pulls embedchain; crewai pulls chromadb.
+embedchain==0.1.128
+chromadb==0.5.23
+fastapi==0.110.3
+python-multipart>=0.0.9
+Jinja2==3.1.4
+jsonschema==4.22.0
+numpy==1.26.4
+oauthlib==3.2.2
+onnxruntime==1.22.0
+openai>=1.68.2
+opentelemetry-api==1.39.1
+opentelemetry-sdk==1.39.1
+opentelemetry-exporter-otlp-proto-http==1.39.1
+pandas==2.2.2
+pillow==10.3.0
+protobuf>=5.0,<7.0
+pydantic>=2.4.2
+pypdf>=4.0.0
+python-dotenv>=1.0.0
+uvicorn[standard]>=0.29.0
+
+# ── Bonus: Database integration ───────────────────────────────────────────────
+sqlalchemy>=2.0.0
+
+# ── Bonus: Queue worker (Celery + Redis) ─────────────────────────────────────
+# These are optional — the app works without them (sync /analyze still works).
+# Install: pip install celery[redis]
+celery[redis]>=5.3.0

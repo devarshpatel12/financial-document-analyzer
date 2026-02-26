@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.DS_Store
+venv/
+outputs/
+analyses.db
+_audit.py
+dump.rdb
+data/financial_document_*.pdf
